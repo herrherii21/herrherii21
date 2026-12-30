@@ -25,6 +25,17 @@ Interested in **Full Stack Development** and **DevOps Engineering**, I am focuse
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,tailwind,react,nextjs,vue,angular,nuxt" />
 </p>
 
+### API
+
+<p>
+  <img src="https://cdn.simpleicons.org/swagger/85EA2D" width="48" height="48" alt="REST API" style="border-radius: 22%;" />&nbsp;
+  <img src="https://grpc.io/img/logos/grpc-icon-color.png" width="48" height="48" alt="gRPC" style="border-radius: 22%;" />&nbsp;
+  <img src="https://cdn.simpleicons.org/graphql/E10098" width="48" height="48" alt="GraphQL" style="border-radius: 22%;" />&nbsp;
+  <img src="https://cdn.simpleicons.org/xml/005FAD" width="48" height="48" alt="SOAP" style="border-radius: 22%;" />&nbsp;
+  <img src="https://cdn.simpleicons.org/socketdotio/010101" width="48" height="48" alt="WebSocket" style="border-radius: 22%;" />&nbsp;
+  <img src="https://cdn.simpleicons.org/mqtt/660066" width="48" height="48" alt="MQTT" style="border-radius: 22%;" />
+</p>
+
 ### Backend
 
 <p>
