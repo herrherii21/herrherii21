@@ -1,4 +1,3 @@
-
 <p align="center">
   <img
     src="./assets/Untitled-1.png"
@@ -54,12 +53,6 @@ Interested in **Full Stack Development** and **DevOps Engineering**, I am focuse
   <img src="https://skillicons.dev/icons?i=java,kotlin,dart,react,flutter" />
 </p>
 
-### Other
-
-<p>
-  <img src="https://skillicons.dev/icons?i=rabbitmq,kafka,solidity,prisma,sequelize,hibernate" />
-</p>
-
 ---
 
 ## ⚙️ DevOps & Infrastructure
@@ -67,8 +60,12 @@ Interested in **Full Stack Development** and **DevOps Engineering**, I am focuse
 ### On-Premises, Bare Metal & Private Cloud
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,nginx,docker" />&nbsp;
-  <img src="https://cdn.simpleicons.org/openstack/ED1944" width="48" height="48" alt="OpenStack" />
+  <img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,nginx,cloudflare" />&nbsp;
+  <img src="https://cdn.simpleicons.org/proxmox/E57000" width="48" height="48" alt="Proxmox VE" />&nbsp;
+  <img src="https://cdn.simpleicons.org/vmware/607078" width="48" height="48" alt="VMware" />&nbsp;
+  <img src="https://cdn.simpleicons.org/openstack/ED1944" width="48" height="48" alt="OpenStack" />&nbsp;
+  <img src="https://cdn.simpleicons.org/apachecloudstack/000000" width="48" height="48" alt="Apache CloudStack" />&nbsp;
+  <img src="https://cdn.simpleicons.org/canonical/77216F" width="48" height="48" alt="Canonical MAAS" />
 </p>
 
 ### Public Cloud Infrastructure
@@ -76,13 +73,21 @@ Interested in **Full Stack Development** and **DevOps Engineering**, I am focuse
 <p>
   <img src="https://skillicons.dev/icons?i=aws,gcp,azure" />&nbsp;
   <img src="https://cdn.simpleicons.org/digitalocean/0080FF" width="48" height="48" alt="DigitalOcean" />&nbsp;
-  <img src="https://cdn.simpleicons.org/vultr/007BFC" width="48" height="48" alt="Vultr" />
+  <img src="https://cdn.simpleicons.org/vultr/007BFC" width="48" height="48" alt="Vultr" />&nbsp;
+  <img src="https://cdn.simpleicons.org/akamai/0096D6" width="48" height="48" alt="Linode (Akamai)" />&nbsp;
+  <img src="https://cdn.simpleicons.org/alibabacloud/FF6A00" width="48" height="48" alt="Alibaba Cloud" />
 </p>
 
 ### Containerization & Infrastructure as Code
 
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,ansible" />
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,ansible" />&nbsp;
+  <img src="https://cdn.simpleicons.org/podman/892CA0" width="48" height="48" alt="Podman" />&nbsp;
+  <img src="https://cdn.simpleicons.org/containerd/575757" width="48" height="48" alt="containerd" />&nbsp;
+  <img src="https://cdn.simpleicons.org/helm/0F1689" width="48" height="48" alt="Helm" />&nbsp;
+  <img src="https://cdn.simpleicons.org/pulumi/8A3391" width="48" height="48" alt="Pulumi" />&nbsp;
+  <img src="https://cdn.simpleicons.org/packer/02A8EF" width="48" height="48" alt="Packer" />&nbsp;
+  <img src="https://cdn.simpleicons.org/vagrant/1868F2" width="48" height="48" alt="Vagrant" />
 </p>
 
 ### DevOps, CI/CD & Monitoring
@@ -91,10 +96,16 @@ Interested in **Full Stack Development** and **DevOps Engineering**, I am focuse
   <img src="https://skillicons.dev/icons?i=git,github,githubactions,gitlab,bitbucket,jenkins,prometheus,grafana" />
 </p>
 
-### Security & Cybersecurity
+### Cybersecurity & Security Operations
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,kali,bash,powershell,elasticsearch" />
+  <img src="https://skillicons.dev/icons?i=linux,kali,bash,powershell,elasticsearch" />&nbsp;
+  <img src="https://cdn.simpleicons.org/elastic/005571" width="48" height="48" alt="Elastic" />&nbsp;
+  <img src="https://cdn.simpleicons.org/graylog/FF3633" width="48" height="48" alt="Graylog" />&nbsp;
+  <img src="https://cdn.simpleicons.org/vault/000000" width="48" height="48" alt="HashiCorp Vault" />&nbsp;
+  <img src="https://cdn.simpleicons.org/trivy/1904DA" width="48" height="48" alt="Trivy" />&nbsp;
+  <img src="https://cdn.simpleicons.org/snort/F6A704" width="48" height="48" alt="Snort" />&nbsp;
+  <img src="https://cdn.simpleicons.org/wireshark/1679A7" width="48" height="48" alt="Wireshark" />
 </p>
 
 ---
@@ -111,6 +122,10 @@ Interested in **Full Stack Development** and **DevOps Engineering**, I am focuse
 
 <p>
   <img src="https://skillicons.dev/icons?i=c,cpp,cs,go,rust,jest,vitest,cypress,selenium,anaconda,python,tensorflow,pytorch,opencv" />
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=rabbitmq,kafka,solidity,prisma,sequelize,hibernate" />
 </p>
 
 ---
