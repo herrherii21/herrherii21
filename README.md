@@ -54,6 +54,12 @@ Interested in **Full Stack Development** and **DevOps Engineering**, I am focuse
   <img src="https://skillicons.dev/icons?i=java,kotlin,dart,react,flutter" />
 </p>
 
+### Other
+
+<p>
+  <img src="https://skillicons.dev/icons?i=rabbitmq,kafka,solidity,prisma,sequelize,hibernate" />
+</p>
+
 ---
 
 ## ⚙️ DevOps & Infrastructure
