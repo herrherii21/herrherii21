@@ -64,16 +64,25 @@ Interested in **Full Stack Development** and **DevOps Engineering**, I am focuse
 
 ## ⚙️ DevOps & Infrastructure
 
-### Infrastructure & Operating Systems
+### On-Premises, Bare Metal & Private Cloud
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,docker,nginx,cloudflare" />
+  <img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,nginx,docker" />&nbsp;
+  <img src="https://cdn.simpleicons.org/openstack/ED1944" width="48" height="48" alt="OpenStack" />
 </p>
 
-### Cloud & Infrastructure as Code
+### Public Cloud Infrastructure
 
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,gcp,azure,terraform,ansible,kubernetes" />
+  <img src="https://skillicons.dev/icons?i=aws,gcp,azure" />&nbsp;
+  <img src="https://cdn.simpleicons.org/digitalocean/0080FF" width="48" height="48" alt="DigitalOcean" />&nbsp;
+  <img src="https://cdn.simpleicons.org/vultr/007BFC" width="48" height="48" alt="Vultr" />
+</p>
+
+### Containerization & Infrastructure as Code
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,ansible" />
 </p>
 
 ### DevOps, CI/CD & Monitoring
